@@ -1,0 +1,14 @@
+.console-layout{display:grid;grid-template-columns:230px 1fr;gap:1.8rem;padding:2rem 0 3rem;align-items:start}
+@media(max-width:860px){.console-layout{grid-template-columns:1fr}}
+.console-side{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:1rem;position:sticky;top:84px}
+.console-side h3{font-size:.8rem;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);padding:.4rem .6rem}
+.console-link{display:flex;gap:.6rem;align-items:center;width:100%;text-align:left;background:none;border:none;padding:.65rem .6rem;border-radius:10px;font-weight:700;color:var(--muted)}
+.console-link svg{width:17px;height:17px}
+.console-link.active{background:var(--brand-soft);color:var(--brand)}
+.console-link:hover{background:var(--surface-2)}
+.toolbar{display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap;margin-bottom:1.2rem}
+.row-actions{display:flex;gap:.45rem;flex-wrap:wrap}
+textarea.code{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.85rem;min-height:150px}
+.donut-wrap{display:flex;gap:1.5rem;align-items:center;flex-wrap:wrap}
+.donut-legend{display:flex;flex-direction:column;gap:.45rem;font-size:.9rem}
+.donut-legend i{display:inline-block;width:13px;height:13px;border-radius:4px;margin-right:.5rem}
